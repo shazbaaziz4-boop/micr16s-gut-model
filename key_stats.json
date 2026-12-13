@@ -1,0 +1,27 @@
+{
+ "label": "Forward reads, V3 region (100 nt)",
+ "zotus": 663,
+ "offtarget_zotus": 159,
+ "offtarget_read_pct": 7.91473289160784,
+ "rarefaction_depth": 49878,
+ "friedman_chi2": 0.6666666666666643,
+ "friedman_p": 0.71653131057379,
+ "friedman_p_exact": 0.9444444444444444,
+ "anosim_time_R": 0.18518518518518512,
+ "anosim_time_p": 0.1838,
+ "anosim_time_p_within_series": 0.08333333333333333,
+ "anosim_within_series_perms": 216,
+ "anosim_time_rarefied_R": 0.19341563786008228,
+ "anosim_time_rarefied_p": 0.1777,
+ "anosim_series_R": 0.736625514403292,
+ "anosim_series_p": 0.0028,
+ "nmds_stress": 0.0991925111841365,
+ "bc_native_24h_mean": 0.5758288800952971,
+ "bc_native_48h_mean": 0.6432145001553796,
+ "bc_24h_48h_mean": 0.249177856048889,
+ "bc_between_natives": [
+  0.5932226597850913,
+  0.7423030019222058,
+  0.6639876957108135
+ ]
+}

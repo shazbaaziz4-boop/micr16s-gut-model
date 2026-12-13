@@ -1,0 +1,17 @@
+{
+ "classified_phylum_pct": 99.90930977827665,
+ "classified_family_pct": 99.19726662808992,
+ "classified_genus_pct": 80.77030333874802,
+ "up_all3": [
+  "Veillonella",
+  "Escherichia-Shigella",
+  "Extibacter",
+  "Agathobaculum"
+ ],
+ "down_all3": [
+  "Agathobacter",
+  "Fusicatenibacter",
+  "Faecalibacterium",
+  "Ruminococcaceae (unclassified)"
+ ]
+}

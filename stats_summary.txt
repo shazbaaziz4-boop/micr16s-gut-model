@@ -1,40 +1,38 @@
-Dataset: Reverse reads, end of V4 region (93 nt)  [R version]
-Removed 326 off-target zOTUs (5.54% of mapped reads)
-zOTUs: 438   samples: 9
-Rarefaction depth: 50036 reads (1000 iterations averaged)
+Dataset: Forward reads, V3 region (100 nt)
+Removed 159 off-target zOTUs (7.91% of mapped reads)
+zOTUs: 663   samples: 9
+Reads per sample: 0=349,637, 1.1=401,422, 2.1=169,272, 9.0=151,763, 9.1=49,878, 9.2=56,994, 10.0=93,776, 10.1=214,131, 10.2=234,371
+Rarefaction depth for alpha diversity: 49,878 reads (1000 iterations averaged)
 
 === Chao1 (rarefied, mean of iterations) ===
-          Native (0 h)  24 h  48 h
-Series A         212.9 210.1 219.0
-Series 9         367.1 271.0 306.0
-Series 10        299.4 298.0 280.3
-Friedman test: chi2(2) = 2.667, asymptotic p = 0.2636, exact p = 0.3611
+time       Native (0 h)   24 h   48 h
+series                               
+Series A          316.1  326.5  339.1
+Series 9          531.7  441.9  388.5
+Series 10         492.4  476.3  450.3
+Friedman test: chi2(2) = 0.667, asymptotic p = 0.7165, exact p = 0.9444 (n = 3 series, k = 3 time points)
 Post-hoc: Dunn's test on Friedman mean ranks
-       group1 group2 mean_rank1 mean_rank2       z  p_raw p_bonferroni p_holm
- Native (0 h)   24 h      2.667      1.333 -1.6330 0.1025       0.3074 0.3074
- Native (0 h)   48 h      2.667      2.000 -0.8165 0.4142       1.0000 0.8284
-         24 h   48 h      1.333      2.000  0.8165 0.4142       1.0000 0.8284
-Sensitivity: paired Wilcoxon signed-rank (exact) + Holm
-       group1 group2 V p_raw p_holm
- Native (0 h)   24 h 6  0.25   0.75
- Native (0 h)   48 h 5  0.50   1.00
-         24 h   48 h 2  0.75   1.00
+      group1 group2  mean_rank1  mean_rank2       z  p_raw  p_bonferroni  p_holm
+Native (0 h)   24 h      2.3333      2.0000 -0.4082 0.6831           1.0     1.0
+Native (0 h)   48 h      2.3333      1.6667 -0.8165 0.4142           1.0     1.0
+        24 h   48 h      2.0000      1.6667 -0.4082 0.6831           1.0     1.0
+Sensitivity: paired Wilcoxon signed-rank (exact) + Holm  [note: with n = 3 the smallest possible p is 0.25]
+      group1 group2   W  p_raw  p_holm
+Native (0 h)   24 h 1.0    0.5     1.0
+Native (0 h)   48 h 1.0    0.5     1.0
+        24 h   48 h 1.0    0.5     1.0
 
 === Beta diversity: Bray-Curtis on relative abundances ===
-ANOSIM, time point (9999 free permutations): R = 0.202, p = 0.1292
-ANOSIM, time point, permutations within series (exact, 216): R = 0.202, p = 0.0833
-ANOSIM on rarefied counts: R = 0.210, p = 0.1188
-ANOSIM, series: R = 0.539, p = 0.0220
+ANOSIM, grouping = time point (9999 free permutations): R = 0.185, p = 0.1838
+ANOSIM, grouping = time point, permutations restricted within series (exact, 216 perms): R = 0.185, p = 0.0833
+ANOSIM on rarefied counts (sensitivity): R = 0.193, p = 0.1777
+ANOSIM, grouping = series (donor/run effect): R = 0.737, p = 0.0028
 
-Bray-Curtis dissimilarity within each series:
-    series native_vs_24h native_vs_48h h24_vs_48h
-  Series A         0.618         0.655      0.221
-  Series 9         0.511         0.592      0.220
- Series 10         0.600         0.651      0.328
-Mean native->24 h = 0.576, native->48 h = 0.633; between native samples of different series = 0.588 (0.460-0.679)
-NMDS stress = 0.058
-
-=== Taxonomy (SINTAX, SILVA 138.2, confidence >= 0.8) ===
-Reads classified to genus: 84.9%
-Genera (mean >= 0.5%) >2-fold UP at 48 h in all 3 series: Veillonella, Escherichia-Shigella, Oscillospiraceae (unclassified), Mediterraneibacter, Dorea, UCG-003, Lachnospiraceae (unclassified), Agathobaculum
-Genera (mean >= 0.5%) >2-fold DOWN at 48 h in all 3 series: Alistipes, Ruminococcaceae (unclassified), Agathobacter, Fusicatenibacter, Faecalibacterium, Lachnospira
+Bray-Curtis dissimilarity within each series (0 = identical, 1 = no shared zOTUs):
+           native_vs_24h  native_vs_48h  h24_vs_48h
+series                                             
+Series A           0.638          0.672       0.223
+Series 9           0.507          0.609       0.219
+Series 10          0.582          0.649       0.305
+Mean native->24 h = 0.576, native->48 h = 0.643; between different series' native samples = 0.664 (range 0.593-0.742)
+NMDS stress (Kruskal stress-1) = 0.099
